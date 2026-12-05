@@ -23,7 +23,7 @@ export default async function handler(req) {
   }
 
   const provider = settings.ai.provider || "gemini";
-  const model = settings.ai.model || "gemini-2.5-flash";
+  const model = settings.ai.model || "gemini-3.5-flash-lite";
   const apiKey = (settings.ai.apiKey || "").trim() || resolveEnvApiKey(provider);
 
   if (!apiKey) {

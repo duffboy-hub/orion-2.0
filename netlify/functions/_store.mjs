@@ -7,7 +7,7 @@ const DEFAULT_SETTINGS = {
   ai: {
     enabled: true,
     provider: "gemini",
-    model: "gemini-2.5-flash",
+    model: "gemini-3.5-flash-lite",
     apiKey: "",
     systemPrompt: "",
     temperature: 0.45,
