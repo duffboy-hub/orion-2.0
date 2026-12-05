@@ -671,9 +671,9 @@
   <script>
     const PROVIDER_MODELS = {
       gemini: [
-        { id: "gemini-2.5-flash", label: "gemini-2.5-flash (Free + Vision)" },
-        { id: "gemini-2.5-pro", label: "gemini-2.5-pro (Free Deep)" },
-        { id: "gemini-2.0-flash", label: "gemini-2.0-flash (Free Fast)" }
+        { id: "gemini-3.5-flash-lite", label: "gemini-3.5-flash-lite (Free + Vision)" },
+        { id: "gemini-2.5-flash", label: "gemini-2.5-flash (Legacy)" },
+        { id: "gemini-2.5-pro", label: "gemini-2.5-pro (Deep)" }
       ],
       groq: [
         { id: "llama-3.3-70b-versatile", label: "llama-3.3-70b (Free + Tools)" },
@@ -808,7 +808,7 @@
 
       $("admAiEnabled").checked = ai.enabled !== false;
       $("admAiProvider").value = ai.provider || "gemini";
-      populateModels(ai.provider || "gemini", ai.model || "gemini-2.5-flash");
+      populateModels(ai.provider || "gemini", ai.model || "gemini-3.5-flash-lite");
       $("admAiTemp").value = ai.temperature ?? 0.45;
       $("admAiLimit").value = ai.dailyUserLimit ?? 50;
       $("admAiPrompt").value = ai.systemPrompt || "";
