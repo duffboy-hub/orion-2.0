@@ -1,0 +1,9 @@
+{
+  "name": "orion-forex-app",
+  "version": "2.7.0",
+  "private": true,
+  "description": "ORION Forex Session Clock, Trading Journal, AI Coach & Admin Backend on Netlify",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
